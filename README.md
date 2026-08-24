@@ -49,3 +49,7 @@ face-filters/
 
 - `E` — cycle to the next filter
 - `Q` — quit the app
+
+## License
+
+MIT — see [LICENSE](LICENSE).
