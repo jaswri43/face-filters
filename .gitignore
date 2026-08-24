@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+frame.jpg
+filtered_frame.jpg
